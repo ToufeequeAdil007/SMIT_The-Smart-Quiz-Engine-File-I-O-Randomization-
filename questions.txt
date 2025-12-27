@@ -1,0 +1,12 @@
+What is the capital of France? | Paris | London | A
+Is Python a programming language? | Yes | No | A
+What is 5 + 7? | 12 | 13 | A
+Is the Earth flat? | Yes | No | B
+What color is the sky on a clear day? | Blue | Green | A
+Does water boil at 100°C at sea level? | Yes | No | A
+Is HTML a programming language? | Yes | No | B
+What is the largest planet in our solar system? | Jupiter | Saturn | A
+Do cats bark? | Yes | No | B
+Is AI short for Artificial Intelligence? | Yes | No | A
+Is 2 + 2 equal to 4? | Yes | No | A
+Is the Sun a star? | Yes | No | A
